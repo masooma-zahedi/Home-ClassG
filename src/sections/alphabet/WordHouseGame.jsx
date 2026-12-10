@@ -664,12 +664,6 @@ const wordSets = [
       image: "/images/shivering.png",
     },
     {
-      word: "خونه",
-      syllables: ["خو", "نه"],
-      sounds: ["خ", "و", "ن", "ه"],
-      image: "/images/home.png",
-    },
-    {
       word: "خانه",
       syllables: ["خا", "نه"],
       sounds: ["خ", "ا", "ن", "ه"],

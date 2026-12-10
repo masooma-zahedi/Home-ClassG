@@ -25,6 +25,7 @@ export default function Home() {
         {/* <SyllableAppwithCategory category="ض"/> */}
       {/* <BrokenGlass/>  */}
               {/* <WordFlipBox/> */}
+      <SentenceObject/>
       <WordHouseGame/>
       <StoryPage3 groupKey="alefba" wantedTitle="بازی در بَرف"/>
       {/* <SyllableApp3333 category="ق" />  */}
@@ -42,7 +43,6 @@ export default function Home() {
       {/* <SpellingGame/> */}
       {/* <MatchingLettersPicturs/> */}
       <CardAlphaCompo/> 
-      {/* <SentenceObject/> */}
 
     <div className="my-4">
       <h4 className="my-4 text-center bg-info p-3 rounded">صداهای کوتاه</h4>
